@@ -2,46 +2,6 @@
 
 ![Logo Informatici Antifascisti](assets/logo.png)
 
-> Informatiker aller Welt, vereinigt euch.
-
-Dieses Repository stellt Logo, Druckvorlagen und Materialien für alle zur Verfügung, die in der IT arbeiten und sich klar gegen Faschismus, Rechtsruck und Ausgrenzung positionieren.
-
----
-
-## Das Manifest
-
-Wir sind Informatikerinnen und Informatiker. Wir sind Admins, Entwicklerinnen, Architekten, Helpdesk, Support, Forensiker, Studierende, Pentester und Quereinsteiger. Wir sind Nerds, Hackerinnen, Hacker, Script Kiddies und die Leute, die um 3 Uhr morgens den Server wieder zum Laufen bringen.
-
-**1.** Man hat uns immer in Schubladen gesteckt. Wir wurden als Nerds belächelt, als Gefahr verdächtigt und als Kostenstelle behandelt. Wir lassen uns nicht mehr einordnen.
-
-**2.** IT war schon immer bunt. Unter uns waren Menschen aller Herkunft, aller Sprachen, aller Geschlechter und aller Glaubensrichtungen. Wer Code schreibt, fragt nicht nach dem Pass, sondern nach dem Problem.
-
-**3.** IT war schon immer global. Protokolle kennen keine Grenzen. Pakete finden ihren Weg über Kontinente, Menschen finden ihren Weg zueinander. Wir waren immer vernetzt, und wir bleiben es.
-
-**4.** Wir glauben an offene Systeme, nachvollziehbaren Code und Wissen, das allen gehört. Wer Systeme versteht, darf sie hinterfragen. Wer sie hinterfragt, darf sie verbessern.
-
-**5.** Wir erkennen Macht an ihrem Zugriff auf Daten. Wer vorschreibt, welche Plattform wir nutzen, welche Daten wir preisgeben und wer mitlesen darf, übt Kontrolle aus. Dagegen stellen wir uns, egal ob der Anspruch von einer Partei, einem Staat, einem Konzern oder einer einzelnen Person kommt.
-
-**6.** Wir achten Menschen nach ihrem Handeln, nicht nach Titeln, Reichweite oder Kontostand. Ein Kontrollverlust über Infrastruktur ist kein Zeichen von Stärke, und ein Tech-Milliardär ist nicht automatisch ein Vorbild.
-
-**7.** Wir bauen Systeme, die Menschen schützen statt sie zu überwachen. Datenschutz, Barrierefreiheit und Sicherheit sind keine Nebensache, sondern Teil jeder guten Architektur.
-
-**8.** Wir sehen, wie Hetze, Desinformation und Feindbilder über Netzwerke verbreitet werden. Wir weigern uns, daran mitzuwirken. Wer Code, Infrastruktur oder Daten für Ausgrenzung bereitstellt, ist nicht neutral, sondern Teil des Problems.
-
-**9.** Wir sind nicht unpolitisch. Technik ist nie neutral, weil Menschen sie bauen, betreiben und einsetzen. Wer schweigt, entscheidet sich nicht gegen Politik, sondern für die, die gerade am lautesten sind.
-
-**10.** Wir stehen auf. Wir zeigen Flagge, im Team, im Unternehmen, in der Community und im Netz. Wir unterstützen einander, auch wenn es unbequem wird.
-
-**11.** Wir teilen Wissen, Vorlagen und Werkzeuge, damit andere mitmachen können. Niemand muss das Rad neu erfinden, und niemand muss allein stehen.
-
-**12.** Wir sind viele. Wir sind überall. Und wir sind nicht bereit, schweigend zuzusehen.
-
----
-
-# Informatici Antifascisti
-
-![Logo Informatici Antifascisti](assets/logo.png)
-
 > Informatici of the world, unite.
 
 This repository provides the logo, print templates and materials for everyone who works in IT and clearly opposes fascism, the rise of the far right and exclusion.
