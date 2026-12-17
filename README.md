@@ -45,7 +45,7 @@ We are IT people. We are admins, developers, architects, helpdesk staff, support
 ├── assets/
 │   └── logo.png   Logo
 ├── print/
-│   └── *.pdf      Print template
+│   └── Informatici_Antifascisti_Sticker_80mm.pdf      Print template
 └── README.md      This manifesto
 ```
 
